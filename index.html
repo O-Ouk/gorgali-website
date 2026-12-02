@@ -106,14 +106,24 @@ body{font-family:'Vazirmatn',Tahoma,Arial,sans-serif;background:var(--bg);color:
         <h3>📰 اخبار</h3>
 
         <div class="news-item">
-            <strong>📢 گروه ایتا:</strong><br>
-            حتماً <strong>گروه ایتا</strong> را نگاه کنید.
+            <strong>🎮 خرید دیسک:</strong><br>
+            فعلاً به دلیل <strong>کمبود حافظهٔ PS5</strong>، خرید دیسک <strong>منتفی است</strong>.
+        </div>
+
+        <div class="news-item">
+            <strong>📡 مودم:</strong><br>
+            پس از اتمام اینترنت <strong>Home2.g</strong>، مودم <strong>کاملاً جمع‌آوری می‌شود</strong>.
+        </div>
+
+        <div class="news-item">
+            <strong>🛒 خریدهای آینده:</strong><br>
+            پس از اتمام خریدهای فعلی، <strong>خریدهای جدیدی</strong> هم داریم؛<br>
+            پس از اتمام همهٔ آن‌ها، <strong>شاید خریداری شوند</strong>.
         </div>
 
         <div class="news-item">
             <strong>🍱 پول بوفه:</strong><br>
-            هر ماه <strong>هفته‌ای ۲۰۰,۰۰۰ تومان</strong>.<br>
-            جمعاً <strong>۸۰۰,۰۰۰ تومان در ماه</strong>.
+            ماهیانه <strong>۸۰۰,۰۰۰ تومان</strong>؛ در ۴ هفته، <strong>هفته‌ای ۲۰۰,۰۰۰ تومان</strong>.
         </div>
     </div>
 </div>
@@ -139,10 +149,10 @@ body{font-family:'Vazirmatn',Tahoma,Arial,sans-serif;background:var(--bg);color:
 
         <div class="finance-section">
             <h4>📅 پول ماهیانه دی</h4>
-            <p><strong>جمع پول ماهیانه: ۲۹,۹۱۱,۰۰۰ تومان</strong></p>
+            <p><strong>جمع پول ماهیانه: ۳۱,۲۷۶,۰۰۰ تومان</strong></p>
             <div class="finance-note">
                 <i class="fas fa-plus-circle" style="margin-left:6px"></i>
-                این مبلغ شامل <strong>۱,۰۰۰,۰۰۰ تومان</strong> اضافه بابت خرید اینترنت است.<br>
+                این مبلغ شامل <strong>۱,۰۰۰,۰۰۰ تومان</strong> بابت خرید اینترنت است.<br>
                 پول اینترنت جداگانه حساب نشده و <strong>با پول ماهیانه</strong> حساب می‌شود.
             </div>
         </div>
@@ -150,8 +160,7 @@ body{font-family:'Vazirmatn',Tahoma,Arial,sans-serif;background:var(--bg);color:
         <div class="finance-section">
             <h4>📜 برنامه پول ماهیانه</h4>
             <ul>
-                <li>پول ماهیانه <strong>فعلی: ۱۲,۰۰۰,۰۰۰ تومان</strong></li>
-                <li>پول ماهیانه <strong>اسفند ماه و اسفند ماه به بعد: ۲۰,۰۰۰,۰۰۰ تومان</strong></li>
+                <li>پس از اسفند ماه، <strong>تا اطلاع ثانوی</strong>: پول ماهیانه <strong>۲۰,۰۰۰,۰۰۰ تومان</strong> می‌باشد.</li>
             </ul>
         </div>
     </div>
@@ -248,10 +257,8 @@ function closeAssistantModal(){ document.getElementById('assistant-modal').style
 const shopItems = [
     {t:"مودم جیبی", l:"https://www.digikala.com/product/dkp-14185411", c:"📶 تجهیزات مودم", st:"no", r:null},
     {t:"هدست گیمینگ ریزر", l:"https://www.digikala.com/product/dkp-3537683", c:"🎮 گیمینگ", st:"no", r:null},
-    {t:"Ratchet & Clank: Rift Apart دیسک", l:"https://www.digikala.com/product/dkp-6051978", c:"🎮 بازی", st:"no", r:null},
-    {t:"Sackboy دیسک", l:"https://www.digikala.com/product/dkp-6053986", c:"🎮 بازی", st:"no", r:null},
-    {t:"God of War Ragnarok دیسک", l:"https://www.digikala.com/product/dkp-18163330", c:"🎮 بازی", st:"no", r:null},
-    {t:"دیسک ولورین", l:"https://pspro.ir/product/marvels-wolverine-ps5", c:"🎮 بازی", st:"no", r:null},
+    {t:"اینترنت", l:null, c:"🌐 اینترنت", st:"no", r:"هر ماه خریداری می‌شود"},
+    {t:"فیلترشکن", l:null, c:"🌐 اینترنت", st:"no", r:"هر ماه خریداری می‌شود"},
     {t:"تلویزیون", l:"https://www.digikala.com/product/dkp-21508982", c:"📺 لوازم خانگی و الکترونیک", st:"no", r:null},
     {t:"رادیو", l:"https://www.digikala.com/product/dkp-7325580", c:"📺 لوازم خانگی و الکترونیک", st:"no", r:null},
     {t:"جعبه کمک اولیه", l:"https://www.digikala.com/product/dkp-21342059", c:"📺 لوازم خانگی و الکترونیک", st:"no", r:null},
@@ -277,7 +284,7 @@ function renderList(items){
     }).join('');
 }
 
-const catOrder = ["📶 تجهیزات مودم","🎮 گیمینگ","🎮 بازی","📺 لوازم خانگی و الکترونیک","📱 موبایل و لوازم جانبی","🛒 خرید‌ها","📱 سیم‌کارت","🛍️ خرید حضوری"];
+const catOrder = ["📶 تجهیزات مودم","🎮 گیمینگ","🌐 اینترنت","📺 لوازم خانگی و الکترونیک","📱 موبایل و لوازم جانبی","🛒 خرید‌ها","📱 سیم‌کارت","🛍️ خرید حضوری"];
 
 let shopHTML = '';
 catOrder.forEach(cat => {
